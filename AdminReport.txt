@@ -1,6 +1,6 @@
 The Name of this Application is 'Expense Tracker App' .
 This is a web app and we are going to use different technologies to built it.
-#Adding one line here by demo1
+#Adding one line here by demo1 by demo2
 Frontend  --->
                 Html, Tailwind CSS, Javascript, ReactJs, ChartJs, 
                 // Dependenices like axios, fetch,
